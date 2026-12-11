@@ -16,6 +16,24 @@ By the end of this lab, you will:
 
 ---
 
+## Video Walkthrough
+
+Watch the full end-to-end Lab 01 build—from architecture and guardrail configuration to fixing Entra Agent Identity RBAC and testing Human-in-the-Loop (HITL) tool approvals:
+
+[![Build Governed AI Agents in Microsoft Foundry | Toolbox + GitHub MCP](https://img.youtube.com/vi/2hpYEgJMmIE/maxresdefault.jpg)](https://youtu.be/2hpYEgJMmIE "Build Governed AI Agents in Microsoft Foundry | Toolbox + GitHub MCP")
+
+| Timestamp | Chapter |
+| :--- | :--- |
+| [00:00](https://youtu.be/2hpYEgJMmIE?t=0) | Architecture: Why Direct Tool Wiring Breaks & 94% Token Reduction |
+| [04:20](https://youtu.be/2hpYEgJMmIE?t=260) | Deploying GPT-5.4 in Microsoft Foundry |
+| [05:42](https://youtu.be/2hpYEgJMmIE?t=342) | Creating a Foundry Toolbox & Connecting Remote GitHub MCP |
+| [07:47](https://youtu.be/2hpYEgJMmIE?t=467) | Configuring Indirect Prompt Injection Guardrails |
+| [09:24](https://youtu.be/2hpYEgJMmIE?t=564) | Building `ops-dev-agent` & Attaching the Governed Toolbox |
+| [11:04](https://youtu.be/2hpYEgJMmIE?t=664) | Fixing Agent Entra Identity RBAC (`Foundry User` Role in Azure IAM) |
+| [12:50](https://youtu.be/2hpYEgJMmIE?t=770) | Live Demo: Human-in-the-Loop Approval Gate, Traces & Declarative YAML |
+
+---
+
 ## Lab Modules
 
 | Step | Document | Description |

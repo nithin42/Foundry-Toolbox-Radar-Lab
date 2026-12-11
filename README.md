@@ -237,7 +237,7 @@ A complete, step-by-step curriculum for engineering teams building secure agents
 
 | Module | Guide | Focus Area | Prerequisites |
 | :--- | :--- | :--- | :--- |
-| **Lab 01** | [Your First Toolbox](workshop/lab01-first-toolbox/README.md) | Managed toolbox provisioning, GitHub MCP server connection, and Streamable HTTP testing. | Azure Subscription, `azd` CLI |
+| **Lab 01** | [Your First Toolbox](workshop/lab01-first-toolbox/README.md) ([Video Walkthrough](https://youtu.be/2hpYEgJMmIE)) | Managed toolbox provisioning, GitHub MCP server connection, and Streamable HTTP testing. | Azure Subscription, `azd` CLI |
 | **Lab 02** | [Multi-Tool Governance](workshop/lab02-multi-tool-governance/README.md) | Custom serverless MCP on Azure Functions, 3-tier RBAC segregation, and live `radar` auditing. | Lab 01, Functions Core Tools |
 | **Lab 03** | [Deploy & Gate](workshop/lab03-deploy-and-gate/README.md) | Hosted agent deployment with `azd up` and automated PR merge gates in GitHub Actions. | Labs 01 & 02, GitHub Repo |
 
